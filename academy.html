@@ -517,6 +517,75 @@ j=d.createElement(s), dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 <!-- EducationEvent schema: add one block per date pair once the dates are fixed (startDate, endDate, location, offers in CHF, organizer, performer = Miki or the partner, eventStatus, backup date in the description). -->
 <link rel="stylesheet" href="flywithmiki.css?v=6">
+<!-- Course structured data (Academy) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "@id": "https://flywithmiki.com/academy.html#course",
+  "name": "FLYwithMIKI Academy 2027: paragliding coaching for licensed pilots",
+  "description": "Season-long paragliding coaching in Central Switzerland for licensed pilots from any school (SHV brevet, IPPI 4 or IPPI 5), March to October 2027: 4 coaching days with Miki (advanced groundhandling, maneuver training, thermals and a first cross-country line), an XC coaching day with Marcel Schmid, a hike and fly day with Mihai Lazar, 4 Advanced Theory evenings online and 30 minutes of 1:1 mentoring every month from March to August. Weather guarantee with backup days. Max. 8 pilots.",
+  "provider": {
+    "@type": "EducationalOrganization",
+    "@id": "https://flywithmiki.com/#organization",
+    "name": "FLYwithMIKI Paragliding School",
+    "url": "https://flywithmiki.com/"
+  },
+  "inLanguage": [
+    "en",
+    "de"
+  ],
+  "courseCode": "ACADEMY-2027",
+  "coursePrerequisites": "Paragliding licence: SHV brevet, IPPI 4 or IPPI 5; own checked equipment and insurance",
+  "hasCourseInstance": [
+    {
+      "@type": "CourseInstance",
+      "name": "Academy Season 2027, 23 February to 9 October 2027",
+      "courseMode": "blended",
+      "startDate": "2027-02-23",
+      "endDate": "2027-10-09",
+      "maximumAttendeeCapacity": 8,
+      "location": {
+        "@type": "Place",
+        "name": "Central Switzerland: Wolfenschiessen, Engelberg valley and nearby flying sites",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kriens",
+          "postalCode": "6012",
+          "addressRegion": "Kanton Luzern",
+          "addressCountry": "CH"
+        }
+      },
+      "instructor": {
+        "@type": "Person",
+        "@id": "https://flywithmiki.com/#miklos-mohos",
+        "name": "Miklós Mohos"
+      }
+    }
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Season Pass 2027 (coaching days, guest coach days, theory evenings, monthly mentoring)",
+      "category": "Paid",
+      "price": "1990",
+      "priceCurrency": "CHF",
+      "availability": "https://schema.org/PreOrder",
+      "validThrough": "2027-02-20",
+      "url": "https://flywithmiki.com/academy.html#book"
+    },
+    {
+      "@type": "Offer",
+      "name": "Mentor Pass 2027 (4 theory evenings and 6 × 30 min 1:1 mentoring)",
+      "category": "Paid",
+      "price": "490",
+      "priceCurrency": "CHF",
+      "availability": "https://schema.org/PreOrder",
+      "url": "https://flywithmiki.com/academy.html#book"
+    }
+  ]
+}
+</script>
 </head>
 
 <body class="w3-white w3-content" style="max-width:1600px">
