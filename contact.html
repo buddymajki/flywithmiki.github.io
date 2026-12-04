@@ -520,14 +520,6 @@ function handleButtonClick(language) {
   if (newPath !== currentPath) { newPath += fileName; window.location.href = newPath; }
 }
 </script>
-<script>
-// conversion signals for GTM: WhatsApp, phone and e-mail clicks (GA gets them only under the visitor's CookieYes consent)
-document.addEventListener('click', function (e) {
-  var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
-  var h = a.getAttribute('href') || '';
-  var ev = h.indexOf('wa.me/') !== -1 ? 'whatsapp_click' : h.indexOf('tel:') === 0 ? 'phone_click' : h.indexOf('mailto:') === 0 ? 'email_click' : null;
-  if (ev) { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: ev, link_url: h.split('?')[0], page_lang: document.documentElement.lang }); }
-});
-</script>
+<script src="/assets/track.js"></script>
 </body>
 </html>

@@ -840,7 +840,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p style="margin-top:6px"><b>Hier fliegen wir zusammen. In der Academy coacht dich Miki.</b></p>
       </div>
       <div style="text-align:center">
-        <a href="https://wa.me/41779766164/?text=Hallo%20Miki%2C%20bitte%20nimm%20mich%20in%20die%20FLYwithMIKI-Pilots-Gruppe%20auf" target="_blank" rel="noopener noreferrer" class="btn-main" style="background:var(--ac); color:#fff !important; margin:0">&#128101; Beitreten (gratis)</a>
+        <a data-product="pilots_group" data-cta="pilots-group" href="https://wa.me/41779766164/?text=Hallo%20Miki%2C%20bitte%20nimm%20mich%20in%20die%20FLYwithMIKI-Pilots-Gruppe%20auf" target="_blank" rel="noopener noreferrer" class="btn-main" style="background:var(--ac); color:#fff !important; margin:0">&#128101; Beitreten (gratis)</a>
       </div>
     </div>
   </div>
@@ -942,14 +942,6 @@ var _af = document.getElementById('academy-form'); if (_af) _af.addEventListener
 function ghPlay(el) { el.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/UinUDk5Szt0?autoplay=1&rel=0" title="Advanced groundhandling" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'; el.onclick = null; }
 function seasonPlay(el) { el.innerHTML = '<video src="../video/teaching_16x9.mp4?v=2" poster="../video/teaching_poster_16x9.webp" title="Mikis Funk-Coaching live" controls autoplay playsinline></video>'; el.onclick = null; }
 </script>
-<script>
-// conversion signals for GTM: WhatsApp, phone and e-mail clicks (GA gets them only under the visitor's CookieYes consent)
-document.addEventListener('click', function (e) {
-  var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
-  var h = a.getAttribute('href') || '';
-  var ev = h.indexOf('wa.me/') !== -1 ? 'whatsapp_click' : h.indexOf('tel:') === 0 ? 'phone_click' : h.indexOf('mailto:') === 0 ? 'email_click' : null;
-  if (ev) { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: ev, link_url: h.split('?')[0], page_lang: document.documentElement.lang }); }
-});
-</script>
+<script src="/assets/track.js"></script>
 </body>
 </html>
