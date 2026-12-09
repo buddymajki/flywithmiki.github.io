@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/intensive.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/intensive.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/intensive.html"/>
@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/prices.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/prices.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/preise.html"/>
@@ -61,7 +61,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/contact.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/contact.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/kontakt.html"/>
@@ -77,7 +77,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/academy.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/academy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/weiterbildung.html"/>
@@ -85,7 +85,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/checkcenter.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.60</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/checkcenter.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/checkcenter.html"/>
@@ -108,7 +108,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/links.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.40</priority>
   </url>
   <url>
@@ -118,7 +118,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/privacy.html</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.20</priority>
   </url>
   <!-- Standalone trilingual tool page (own in-page language switcher, English default) -->
@@ -147,7 +147,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/de/tandem.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/tandem.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/tandem.html"/>
@@ -155,7 +155,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/de/intensive.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/intensive.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/intensive.html"/>
@@ -163,7 +163,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/de/preise.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/preise.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/prices.html"/>
@@ -187,7 +187,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/de/kontakt.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/contact.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/kontakt.html"/>
@@ -203,7 +203,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/de/weiterbildung.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/weiterbildung.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/academy.html"/>
@@ -211,7 +211,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/de/checkcenter.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.60</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/checkcenter.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/checkcenter.html"/>
