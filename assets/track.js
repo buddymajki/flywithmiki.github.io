@@ -68,4 +68,22 @@
       tandem_package: ev === 'whatsapp_click' ? packageOf(h) : ''
     });
   });
+
+  // General contact forms (home, contact page): one contact_form_submit per sent form. The Academy booking
+  // form and the Intensive early list keep their own events (academy_form_submit, early_list_submit).
+  // No form content is sent, only where the form was.
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || !f.getAttribute || (f.getAttribute('action') || '').indexOf('formsubmit.co') === -1) return;
+    if (f.id === 'academy-form' || (f.classList && f.classList.contains('int-form'))) return;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'contact_form_submit',
+      page_lang: document.documentElement.lang,
+      contact_product: productOf(path),
+      contact_page: path,
+      landing_page: landing,
+      cta_location: locationOf(f)
+    });
+  });
 })();
