@@ -5,7 +5,7 @@
   <!-- ======================= ENGLISH (x-default) ======================= -->
   <url>
     <loc>https://flywithmiki.com/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>1.00</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/"/>
@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/compare.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/compare.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/vergleich.html"/>
@@ -131,7 +131,7 @@
   <!-- ======================= GERMAN ======================= -->
   <url>
     <loc>https://flywithmiki.com/de/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/"/>
@@ -171,7 +171,7 @@
   </url>
   <url>
     <loc>https://flywithmiki.com/de/vergleich.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://flywithmiki.com/de/vergleich.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://flywithmiki.com/compare.html"/>
